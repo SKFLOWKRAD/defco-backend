@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1764259182281,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764260347785,
+    "uf": "101",
+    "espacio": "SUM",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764260355053,
+    "uf": "101",
+    "espacio": "SUM",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764260417377,
+    "uf": "101",
+    "espacio": "SUM",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764260856351,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "19:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764260884909,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "19:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764261056039,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "16:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764261112137,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "16:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764261333642,
+    "uf": "101",
+    "espacio": "SUM",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764261356533,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  },
+  {
+    "id": 1764261380430,
+    "uf": "101",
+    "espacio": "Parrilla",
+    "fecha": "2025-11-27",
+    "horario": "09:00",
+    "estado": "cancelada"
+  }
+]
